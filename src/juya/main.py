@@ -8,7 +8,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 BASE_URL = "https://daily.juya.uk/markdown"
-START_DATE = date(2026, 12, 12)
+START_DATE = date(2026, 12, 26)
 OUTPUT_DIR = Path(__file__).resolve().parents[2] / "mds"
 USER_AGENT = "Mozilla/5.0 (compatible; juya-md-archiver/1.0)"
 
